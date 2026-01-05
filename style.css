@@ -1,0 +1,38 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: #fff;
+}
+
+header {
+  padding: 1rem;
+  background: #1f1f1f;
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+input {
+  padding: 0.5rem;
+  flex: 1;
+}
+
+main {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.card {
+  background: #222;
+  border-radius: 6px;
+  padding: 8px;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 6px;
+}
